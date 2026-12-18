@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root_graph"
+    app:startDestination="@id/initialCheckFragment">
+
+    <fragment
+        android:id="@+id/initialCheckFragment"
+        android:name="com.example.fitallinproj.fragments.onboarding.InitialCheckFragment"
+        android:label="fragment_initial_check"
+        tools:layout="@layout/fragment_initial_check" >
+        <action
+            android:id="@+id/action_initialCheck_to_main_graph"
+            app:destination="@id/main_graph" />
+        <action
+            android:id="@+id/action_initialCheckFragment_to_genderFragment"
+            app:destination="@id/genderFragment" />
+    </fragment>
+
+    <navigation android:id="@+id/main_graph"
+        app:startDestination="@id/homeFragment">
+        <action
+            android:id="@+id/action_workoutFragment_to_statsFragment"
+            app:destination="@id/statsFragment" />
+        <action
+            android:id="@+id/action_workoutFragment_to_nutritionFragment"
+            app:destination="@id/nutritionFragment" />
+        <action
+            android:id="@+id/action_workoutFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <fragment
+            android:id="@+id/workoutFragment"
+            android:name="com.example.fitallinproj.fragments.WorkoutFragment"
+            android:label="Allenamento"
+            tools:layout="@layout/fragment_workout">
+            <action
+                android:id="@+id/action_workoutFragment_to_homeFragment"
+                app:destination="@id/homeFragment" />
+            <action
+                android:id="@+id/action_workoutFragment_to_nutritionFragment"
+                app:destination="@id/nutritionFragment" />
+            <action
+                android:id="@+id/action_workoutFragment_to_statsFragment"
+                app:destination="@id/statsFragment" />
+            <action
+                android:id="@+id/action_workoutFragment_to_schedeFragment"
+                app:destination="@id/schedeFragment" />
+            <action
+                android:id="@+id/action_workoutFragment_to_tutorialFragment"
+                app:destination="@id/manualeFragment" />
+            <action
+                android:id="@+id/action_workoutFragment_to_calendarFragment"
+                app:destination="@id/calendarFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/homeFragment"
+            android:name="com.example.fitallinproj.fragments.HomeFragment"
+            android:label="Personale"
+            tools:layout="@layout/fragment_home" >
+            <action
+                android:id="@+id/action_homeFragment_to_nutritionFragment"
+                app:destination="@id/nutritionFragment"
+                app:enterAnim="@android:anim/fade_in" />
+            <action
+                android:id="@+id/action_homeFragment_to_statsFragment"
+                app:destination="@id/statsFragment"
+                app:enterAnim="@android:anim/slide_in_left" />
+            <action
+                android:id="@+id/action_homeFragment_to_profileFragment"
+                app:destination="@id/profileFragment" />
+            <action
+                android:id="@+id/action_homeFragment_to_recordsFragment"
+                app:destination="@id/measurements_graph" />
+            <action
+                android:id="@+id/action_homeFragment_to_goalsFragment"
+                app:destination="@id/goalsFragment" />
+            <action
+                android:id="@+id/action_homeFragment_to_workoutFragment"
+                app:destination="@id/workoutFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/statsFragment"
+            android:name="com.example.fitallinproj.fragments.stats.StatsFragment"
+            android:label="Statistiche"
+            tools:layout="@layout/fragment_stats" >
+            <action
+                android:id="@+id/action_statsFragment_to_homeFragment"
+                app:destination="@id/homeFragment" />
+            <action
+                android:id="@+id/action_statsFragment_to_nutritionFragment"
+                app:destination="@id/nutritionFragment" />
+            <action
+                android:id="@+id/action_statsFragment_to_workoutFragment"
+                app:destination="@id/workoutFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/nutritionFragment"
+            android:name="com.example.fitallinproj.fragments.NutritionFragment"
+            android:label="Nutrizione"
+            tools:layout="@layout/fragment_nutrition" >
+            <action
+                android:id="@+id/action_nutritionFragment_to_homeFragment"
+                app:destination="@id/homeFragment" />
+            <action
+                android:id="@+id/action_nutritionFragment_to_statsFragment"
+                app:destination="@id/statsFragment" />
+            <action
+                android:id="@+id/action_nutritionFragment_to_workoutFragment"
+                app:destination="@id/workoutFragment" />
+            <action
+                android:id="@+id/action_nutritionFragment_to_nutHandbookFragment"
+                app:destination="@id/nutHandbookFragment" />
+            <action
+                android:id="@+id/action_nutritionFragment_to_dietFragment"
+                app:destination="@id/dietFragment" />
+            <action
+                android:id="@+id/action_nutritionFragment_to_diarioPastiFragment"
+                app:destination="@id/diarioPastiFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/profileFragment"
+            android:name="com.example.fitallinproj.fragments.personal.ProfileFragment"
+            android:label="Profilo"
+            tools:layout="@layout/fragment_profile" >
+            <action
+                android:id="@+id/action_profileFragment_to_genderFragment"
+                app:destination="@id/genderFragment" />
+            <action
+                android:id="@+id/action_profileFragment_to_ageFragment"
+                app:destination="@id/ageFragment" />
+            <action
+                android:id="@+id/action_profileFragment_to_lifestyleFragment"
+                app:destination="@id/lifestyleFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/goalsFragment"
+            android:name="com.example.fitallinproj.fragments.personal.GoalsFragment"
+            android:label="Obiettivi Personali"
+            tools:layout="@layout/fragment_goals" />
+        <navigation android:id="@+id/measurements_graph"
+            app:startDestination="@id/measurementsFragment">
+            <fragment
+                android:id="@+id/editRecordFragment"
+                android:name="com.example.fitallinproj.fragments.personal.EditRecordFragment"
+                android:label="Modifica misurazione">
+                <action
+                    android:id="@+id/action_editRecordFragment_to_measurementsFragment"
+                    app:destination="@id/measurementsFragment" />
+                <argument
+                    android:name="record"
+                    app:argType="com.example.fitallinproj.entity.Record"
+                    app:nullable="false" />
+            </fragment>
+            <fragment
+                android:id="@+id/addRecordFragment"
+                android:name="com.example.fitallinproj.fragments.personal.AddRecordFragment"
+                android:label="Nuova misurazione ">
+                <action
+                    android:id="@+id/action_addRecordFragment_to_measurementsFragment"
+                    app:destination="@id/measurementsFragment" />
+            </fragment>
+            <fragment
+                android:id="@+id/measurementsFragment"
+                android:name="com.example.fitallinproj.fragments.personal.MeasurementsFragment"
+                android:label="Le mie misurazioni"
+
+                tools:layout="@layout/fragment_measurements">
+                <action
+                    android:id="@+id/action_measurementsFragment_to_editRecordFragment"
+                    app:destination="@id/editRecordFragment" />
+                <action
+                    android:id="@+id/action_measurementsFragment_to_addRecordFragment"
+                    app:destination="@id/addRecordFragment" />
+            </fragment>
+        </navigation>
+        <fragment
+            android:id="@+id/addExerciseFragment"
+            android:name="com.example.fitallinproj.fragments.workout.AddExerciseFragment"
+            android:label="Nuovo Esercizio"
+            tools:layout="@layout/fragment_add_exercise">
+            <action
+                android:id="@+id/action_addExerciseFragment_to_manualeFragment"
+                app:destination="@id/manualeFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/addSchedaPersonaleFragment"
+            android:name="com.example.fitallinproj.fragments.workout.AddSchedaPersonaleFragment"
+            android:label="addSchedaPersonaleFragment"
+            tools:layout="@layout/fragment_add_scheda_personale">
+            <action
+                android:id="@+id/action_addSchedaPersonaleFragment_to_schedeFragment"
+                app:destination="@id/schedeFragment" />
+            <action
+                android:id="@+id/action_addSchedaPersonaleFragment_to_selezionaEserciziFragment"
+                app:destination="@id/selezionaEserciziFragment" />
+            <action
+                android:id="@+id/action_addSchedaPersonaleFragment_to_routineDetailFragment"
+                app:destination="@id/routineDetailFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/calendarFragment"
+            android:name="com.example.fitallinproj.fragments.workout.CalendarFragment"
+            android:label="Calendario"
+            tools:layout="@layout/fragment_calendar"
+            tools:targetApi="26">
+            <action
+                android:id="@+id/action_calendarFragment_to_routineDetailFragment"
+                app:destination="@id/routineDetailFragment" />
+            <action
+                android:id="@+id/action_calendarFragment_to_workoutFragment"
+                app:destination="@id/workoutFragment" />
+            <action
+                android:id="@+id/action_calendarFragment_to_workoutHistoryFragment"
+                app:destination="@id/workoutHistoryFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/manualeFragment"
+            android:name="com.example.fitallinproj.fragments.workout.ManualeFragment"
+            android:label="Manuale Degli Esercizi"
+            tools:layout="@layout/fragment_manuale">
+            <action
+                android:id="@+id/action_tutorialFragment_to_workoutFragment"
+                app:destination="@id/workoutFragment" />
+            <action
+                android:id="@+id/action_manualeFragment_to_addExerciseFragment"
+                app:destination="@id/addExerciseFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/riepilogoSchedaFragment"
+            android:name="com.example.fitallinproj.fragments.workout.RiepilogoSchedaFragment"
+            android:label="RiepilogoSchedaFragment"
+            tools:layout="@layout/fragment_riepilogo_scheda">
+            <action
+                android:id="@+id/action_riepilogoSchedaFragment_to_selezionaEserciziFragment"
+                app:destination="@id/selezionaEserciziFragment" />
+            <action
+                android:id="@+id/action_riepilogoSchedaFragment_to_schedeFragment"
+                app:destination="@id/schedeFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/routineDetailFragment"
+            android:name="com.example.fitallinproj.fragments.workout.RoutineDetailFragment"
+            android:label="RoutineDetailFragment"
+            tools:layout="@layout/fragment_routine_detail">
+            <action
+                android:id="@+id/action_routineDetailFragment_to_addSchedaPersonaleFragment"
+                app:destination="@id/addSchedaPersonaleFragment" />
+            <action
+                android:id="@+id/action_routineDetailFragment_to_calendarFragment"
+                app:destination="@id/calendarFragment" />
+            <action
+                android:id="@+id/action_routineDetailFragment_to_schedeFragment"
+                app:destination="@id/schedeFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/schedeFragment"
+            android:name="com.example.fitallinproj.fragments.workout.SchedeFragment"
+            android:label="Le Mie Schede"
+            tools:layout="@layout/fragment_schede">
+            <action
+                android:id="@+id/action_schedeFragment_to_workoutFragment"
+                app:destination="@id/workoutFragment" />
+            <action
+                android:id="@+id/action_schedeFragment_to_routineDetailFragment"
+                app:destination="@id/routineDetailFragment" />
+            <action
+                android:id="@+id/action_schedeFragment_to_addSchedaPersonaleFragment"
+                app:destination="@id/addSchedaPersonaleFragment" />
+
+        </fragment>
+        <fragment
+            android:id="@+id/selezionaEserciziFragment"
+            android:name="com.example.fitallinproj.fragments.workout.SelezionaEserciziFragment"
+            android:label="SelezionaEserciziFragment"
+            tools:layout="@layout/fragment_seleziona_esercizi">
+            <action
+                android:id="@+id/action_selezionaEserciziFragment_to_addSchedaPersonaleFragment"
+                app:destination="@id/addSchedaPersonaleFragment" />
+            <action
+                android:id="@+id/action_selezionaEserciziFragment_to_riepilogoSchedaFragment"
+                app:destination="@id/riepilogoSchedaFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/dietFragment"
+            android:name="com.example.fitallinproj.fragments.nutrition.DietFragment"
+            android:label="Tabella settimanale"
+            tools:layout="@layout/fragment_diet">
+            <action
+                android:id="@+id/action_dietFragment_to_nutritionFragment"
+                app:destination="@id/nutritionFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/nutHandbookFragment"
+            android:name="com.example.fitallinproj.fragments.nutrition.NutHandbookFragment"
+            android:label="Valori nutrizionali per 100g"
+            tools:layout="@layout/fragment_nut_handbook">
+            <action
+                android:id="@+id/action_nutHandbookFragment_to_nutritionFragment"
+                app:destination="@id/nutritionFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/diarioPastiFragment"
+            android:name="com.example.fitallinproj.fragments.nutrition.DiarioPastiFragment"
+            android:label="Diario dei pasti">
+            <action
+                android:id="@+id/action_diarioPastiFragment_to_nutritionFragment"
+                app:destination="@id/nutritionFragment" />
+            <action
+                android:id="@+id/action_diarioPastiFragment_to_riepilogoGiornalieroFragment"
+                app:destination="@id/riepilogoGiornalieroFragment" />
+            <action
+                android:id="@+id/action_diarioPastiFragment_to_ricercaPasti"
+                app:destination="@id/ricercaPasti" />
+        </fragment>
+        <fragment
+            android:id="@+id/riepilogoGiornalieroFragment"
+            android:name="com.example.fitallinproj.fragments.nutrition.RiepilogoGiornalieroFragment"
+            android:label="Riepilogo giornaliero">
+            <action
+                android:id="@+id/action_riepilogoGiornalieroFragment_to_diarioPastiFragment"
+                app:destination="@id/diarioPastiFragment" />
+        </fragment>
+        <fragment
+            android:id="@+id/ricercaPasti"
+            android:name="com.example.fitallinproj.fragments.nutrition.RicercaPasti"
+            android:label="Inserimento pasti">
+            <action
+                android:id="@+id/action_ricercaPasti_to_diarioPastiFragment"
+                app:destination="@id/diarioPastiFragment" />
+            <action
+                android:id="@+id/action_ricercaPasti_to_registrazionePasti"
+                app:destination="@id/registrazionePasti" />
+        </fragment>
+        <fragment
+            android:id="@+id/registrazionePasti"
+            android:name="com.example.fitallinproj.fragments.nutrition.RegistrazionePasti"
+            android:label="Composizione nuovo pasto">
+            <action
+                android:id="@+id/action_registrazionePasti_to_ricercaPasti"
+                app:destination="@id/ricercaPasti" />
+        </fragment>
+        <fragment
+            android:id="@+id/workoutHistoryFragment"
+            android:name="com.example.fitallinproj.fragments.workout.WorkoutHistoryFragment"
+            android:label="Storico allenamento"
+            tools:layout="@layout/fragment_routine_detail">
+        <argument
+            android:name="date"
+            app:argType="long" />
+        </fragment>
+    </navigation>
+    <fragment
+        android:id="@+id/confirmStepFragment"
+        android:name="com.example.fitallinproj.fragments.onboarding.ConfirmStepFragment"
+        android:label="fragment_confirm_step"
+        tools:layout="@layout/fragment_confirm_step">
+        <action
+            android:id="@+id/action_ConfirmStepFragment_to_main_graph"
+            app:destination="@id/main_graph" />
+    </fragment>
+    <fragment
+        android:id="@+id/genderFragment"
+        android:name="com.example.fitallinproj.fragments.onboarding.GenderFragment"
+        android:label="fragment_gender"
+        tools:layout="@layout/fragment_gender" >
+        <action
+            android:id="@+id/action_genderFragment_to_ageFragment"
+            app:destination="@id/ageFragment" />
+        <argument
+            android:name="isEditMode"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+    <fragment
+        android:id="@+id/ageFragment"
+        android:name="com.example.fitallinproj.fragments.onboarding.AgeFragment"
+        android:label="fragment_age"
+        tools:layout="@layout/fragment_age" >
+        <action
+            android:id="@+id/action_ageFragment_to_lifestyleFragment"
+            app:destination="@id/lifestyleFragment" />
+        <argument
+            android:name="isEditMode"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+    <fragment
+        android:id="@+id/lifestyleFragment"
+        android:name="com.example.fitallinproj.fragments.onboarding.LifestyleFragment"
+        android:label="fragment_lifestyle"
+        tools:layout="@layout/fragment_lifestyle" >
+        <action
+            android:id="@+id/action_lifestyleFragment_to_confirmStepFragment"
+            app:destination="@id/confirmStepFragment" />
+        <argument
+            android:name="isEditMode"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+
+</navigation>

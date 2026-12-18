@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- Campo nome scheda -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilNomeScheda"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginTop="10dp"
+        app:boxBackgroundMode="outline"
+        app:boxStrokeColor="@color/primary_yellow">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/NomeScheda"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Inserisci nome scheda"
+            android:textColor="?attr/colorOnSurface"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Titolo selezione giorni -->
+    <TextView
+        android:id="@+id/tvSelezionaGiorni"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Seleziona giorni d’allenamento"
+        android:textColor="?attr/colorOnSurface"
+        android:textAppearance="@style/TextAppearance.MaterialComponents.Subtitle1"
+        android:layout_marginTop="65dp"
+        android:layout_gravity="center_horizontal" />
+
+    <LinearLayout
+        android:id="@+id/layoutDaysContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <GridLayout
+            android:id="@+id/gridDays"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:alignmentMode="alignMargins"
+            android:columnCount="3"
+            android:rowCount="3">
+
+            <!-- LUNEDÌ -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardLunedi"
+                style="@style/Widget.FitAllIn.DayCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="L"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_text_selector" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Lunedì"
+                        android:textSize="11sp"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_subtext_selector" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- MARTEDÌ -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMartedi"
+                style="@style/Widget.FitAllIn.DayCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="M"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_text_selector" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Martedì"
+                        android:textSize="11sp"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_subtext_selector" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- MERCOLEDÌ -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMercoledi"
+                style="@style/Widget.FitAllIn.DayCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="M"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_text_selector" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Mercoledì"
+                        android:textSize="11sp"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_subtext_selector" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- GIOVEDÌ -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardGiovedi"
+                style="@style/Widget.FitAllIn.DayCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="G"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_text_selector" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Giovedì"
+                        android:textSize="11sp"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_subtext_selector" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- VENERDÌ -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardVenerdi"
+                style="@style/Widget.FitAllIn.DayCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="V"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_text_selector" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Venerdì"
+                        android:textSize="11sp"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_subtext_selector" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- SABATO -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSabato"
+                style="@style/Widget.FitAllIn.DayCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="S"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_text_selector" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sabato"
+                        android:textSize="11sp"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_subtext_selector" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <Space
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:layout_margin="8dp" />
+
+            <!-- DOMENICA -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardDomenica"
+                style="@style/Widget.FitAllIn.DayCard">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="D"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_text_selector" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Domenica"
+                        android:textSize="11sp"
+                        android:duplicateParentState="true"
+                        android:textColor="@color/day_subtext_selector" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <Space
+                android:layout_width="80dp"
+                android:layout_height="70dp"
+                android:layout_margin="8dp" />
+
+        </GridLayout>
+    </LinearLayout>
+
+    <!-- Messaggio di errore -->
+    <TextView
+        android:id="@+id/tvErrorGiorni"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/design_default_color_error"
+        android:text=""
+        android:visibility="gone"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Pulsanti azione -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="35dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonAnnulla"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Annulla"
+            android:textColor="?attr/colorOnSurface"
+            style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="wrap_content" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonAvanti"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:layout_weight="1"
+            android:text="Avanti"
+            android:backgroundTint="@color/primary_yellow"
+            style="@style/Widget.MaterialComponents.Button.TextButton" />
+    </LinearLayout>
+</LinearLayout>

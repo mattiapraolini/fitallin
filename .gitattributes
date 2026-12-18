@@ -1,0 +1,12 @@
+# Normalizza i fine riga dei file di testo per evitare conflitti tra Windows e Linux/macOS
+* text=auto eol=lf
+
+# File binari noti
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.apk binary
+*.aab binary

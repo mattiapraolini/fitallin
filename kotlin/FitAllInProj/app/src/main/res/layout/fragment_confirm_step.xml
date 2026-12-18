@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/confirmStepLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="?android:colorBackground"
+    tools:context=".fragments.onboarding.ConfirmStepFragment">
+
+    <!-- Messaggio principale -->
+    <TextView
+        android:id="@+id/confirmMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hai completato tutti i passaggi!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Descrizione -->
+    <TextView
+        android:id="@+id/confirmDescription"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Premi su 'Inizia' per accedere alla tua area personale."
+        android:textSize="16sp"
+        android:textColor="?attr/colorOnSurface"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Pulsante conferma -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/confirmButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Inizia"
+        android:textAllCaps="false"
+        android:textColor="?attr/colorOnPrimary"
+        android:backgroundTint="?attr/colorPrimary"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>
+
+
+    <!--    Struttura inizializzazione dati: -->
+    <!--    ->InitialCheckFragment-->
+    <!--    -> GenderFragment-->
+    <!--    -> AgeFragment-->
+    <!--    -> HeightFragment-->
+    <!--    -> LifestyleFragment-->
+    <!--    -> ConfirmStepFragment-->
+    <!--    -> HomeFragment-->

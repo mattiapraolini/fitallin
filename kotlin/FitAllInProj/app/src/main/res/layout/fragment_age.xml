@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ageFragmentRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="?android:attr/colorBackground"
+    tools:context=".fragments.onboarding.AgeFragment">
+
+    <!-- Titolo -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/ageTitleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="@font/poppins"
+        android:text="Qual è la tua data di nascita?"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Campo Data (non editabile manualmente, apre il DatePicker) -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/dateInputLayout"
+        style="@style/App.TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Seleziona una data"
+        android:layout_marginBottom="32dp"
+        app:boxStrokeWidth="1dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/dateEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:focusable="false"
+            android:inputType="none"
+            android:importantForAutofill="no"
+            android:contentDescription="birth_date_field"
+            android:textColor="?attr/colorOnSurface"
+            tools:text="12/08/1995" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Pulsante Avanti -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/next"
+        android:textColor="?attr/colorOnPrimary"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorPrimary"
+        tools:text="Avanti" />
+
+</LinearLayout>

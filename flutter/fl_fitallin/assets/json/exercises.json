@@ -1,0 +1,216 @@
+[
+  {
+    "name": "Lat Machine",
+    "imageUri": "assets/images/workout/lat_machine.png",
+    "gifUri": "assets/gifs/lat_machine.gif",
+    "muscleGroup": "Schiena",
+    "recovery": 90,
+    "description": "Obiettivo: Sviluppare la larghezza e la forza del gran dorsale, migliorando la postura e la stabilità scapolare.\n\nMuscoli coinvolti:\n• Primari: Gran dorsale\n• Sinergici: Bicipiti brachiali, romboidi, trapezio medio e inferiore, deltoide posteriore\n\nPosizione di partenza:\n1. Siediti con le ginocchia bloccate sotto il supporto imbottito.\n2. Afferra la barra con presa prona (palmi in avanti), larghezza leggermente superiore alle spalle.\n3. Tronco inclinato all’indietro di circa 10–15°, petto aperto, sguardo in avanti.\n\nEsecuzione:\n• Fase concentrica (discesa): inspira, contrai i dorsali e guida la barra verso il petto. Mantieni i gomiti lungo il corpo e le scapole addotte.\n• Fase eccentrica (risalita): espira lentamente, controllando la risalita della barra fino all’estensione completa delle braccia.\n\nConsigli pratici:\n• Mantieni sempre il petto in fuori e la schiena in leggera lordosi neutra.\n• Evita movimenti di inarcamento o oscillazione del busto.\n• Regola il carico per garantire la tecnica perfetta."
+  },
+  {
+    "name": "Tricipiti con la corda",
+    "imageUri": "assets/images/workout/tricipiti_con_la_corda.png",
+    "gifUri": "assets/gifs/tricipiti_con_la_corda.gif",
+    "muscleGroup": "Tricipiti",
+    "recovery": 90,
+    "description": "Obiettivo: Sviluppare forza e definizione del tricipite brachiale, migliorando la stabilità dell’articolazione del gomito.\n\nMuscoli coinvolti:\n• Primari: tricipite brachiale\n• Sinergici: anconeo, deltoide posteriore\n\nPosizione di partenza:\n1. In piedi di fronte alla torre del cavo, piedi alla larghezza delle anche.\n2. Afferra la corda con presa neutra (pollici verso l’interno).\n3. Gomiti fermi lungo i fianchi, schiena dritta, sguardo in avanti.\n\nEsecuzione:\n• Fase concentrica (spinta): espira e spingi la corda verso il basso fino a completa estensione dei gomiti.\n• Fase eccentrica (ritorno): inspira e risali lentamente sotto controllo.\n\nConsigli pratici:\n• Mantieni i gomiti vicini al torso per isolare il tricipite.\n• Blocca il corpo: evita oscillazioni o sollevamenti di spalle."
+  },
+  {
+    "name": "Tricipiti con manubrio",
+    "imageUri": "assets/images/workout/tricipiti_con_manubrio.png",
+    "gifUri": "assets/gifs/tricipiti_con_manubrio.gif",
+    "muscleGroup": "Tricipiti",
+    "recovery": 90,
+    "description": "Obiettivo: Aumentare forza e massa del tricipite brachiale, migliorando la stabilità del gomito.\n\nMuscoli coinvolti:\n• Primari: tricipite brachiale\n• Sinergici: anconeo, deltoide posteriore\n\nPosizione di partenza:\n1. In piedi o seduto con la schiena dritta, un manubrio in una mano.\n2. Il gomito piegato a 90°, avambraccio verticale, polso neutro.\n3. Mantieni il braccio aderente al fianco.\n\nEsecuzione:\n• Fase concentrica (spinta): espira ed estendi il gomito, portando il manubrio verso il basso.\n• Fase eccentrica (ritorno): inspira e risali lentamente.\n\nConsigli pratici:\n• Mantieni il gomito fisso e vicino al corpo per isolare il tricipite.\n• Evita movimenti di spalla o oscillazioni del busto."
+  },
+  {
+    "name": "Lento Manubri",
+    "imageUri": "assets/images/workout/lento_manubri.png",
+    "gifUri": "assets/gifs/lento_manubri.gif",
+    "muscleGroup": "Spalle",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare forza e massa del deltoide, migliorando stabilità e resistenza della spalla.\n\nMuscoli coinvolti:\n• Primari: deltoide (fibre anteriori e mediali)\n• Sinergici: trapezio superiore, tricipite brachiale, serrato anteriore\n\nPosizione di partenza:\n1. Seduto su panca con schienale eretto (o in piedi con core contratto).\n2. Mani allineate alle spalle, manubri appoggiati all’altezza della clavicola, polsi neutri.\n3. Gomiti rivolti leggermente in avanti (~15°), piedi piantati a terra alla larghezza delle anche.\n\nEsecuzione:\n• Fase concentrica (spinta): espira ed estendi le braccia verso l’alto in linea con le spalle, senza bloccare completamente i gomiti.\n• Fase eccentrica (ritorno): inspira e abbassa i manubri sotto controllo fino a riportarli alla posizione di partenza.\n\nConsigli pratici:\n• Mantieni il busto stabile e evita l’iperestensione lombare.\n• Parti con carichi moderati per apprendere la traiettoria corretta.\n\nErrori comuni:\n• Spingere i manubri troppo indietro.\n• Scavalcare la testa con i manubri.\n• Oscillazioni del busto.\n\nVarianti:\n• Lento Arnold.\n• Lento davanti alternato (in piedi).\n\nBenefici:\n• Aumento della definizione e della massa del deltoide.\n• Migliore postura e stabilità scapolare.\n• Esercizio funzionale per movimenti di sollevamento sopra la testa."
+  },
+  {
+    "name": "Leg Extension",
+    "imageUri": "assets/images/workout/leg_extension.png",
+    "gifUri": "assets/gifs/leg_extension.gif",
+    "muscleGroup": "Gambe",
+    "recovery": 90,
+    "description": "Obiettivo:\nIsolare e sviluppare il quadricipite femorale, migliorando forza e definizione.\n\nMuscoli coinvolti:\n• Primari: quadricipite femorale\n• Sinergici: ileopsoas, tibiale anteriore\n\nPosizione di partenza:\n1. Siediti sulla macchina Leg Extension, schiena ben appoggiata allo schienale.\n2. Gambe piegate a 90° e rullo sopra le caviglie.\n3. Impugna le maniglie laterali.\n\nEsecuzione:\n• Estensione: espira ed estendi le gambe fino a completa estensione.\n• Ritorno: inspira e abbassa lentamente il rullo fino alla piega iniziale.\n\nConsigli pratici:\n• Mantieni il bacino stabile.\n• Controlla sempre la fase eccentrica.\n\nErrori comuni:\n• Iperestendere il ginocchio.\n• Inarcare la schiena.\n• Usare inerzia.\n\nVarianti:\n• Leg Extension unilaterale.\n• Pausa in massima estensione.\n\nBenefici:\n• Incremento mirato della forza e definizione del quadricipite.\n• Miglioramento della stabilità del ginocchio.\n• Ideale per fasi di definizione o riabilitazione."
+  },
+  {
+    "name": "Pectoral Machine",
+    "imageUri": "assets/images/workout/pectoral_machine.png",
+    "gifUri": "assets/gifs/pectoral_machine.gif",
+    "muscleGroup": "Petto",
+    "recovery": 90,
+    "description": "Obiettivo:\nIsolare e potenziare i muscoli pettorali.\n\nMuscoli coinvolti:\n• Primari: grande pettorale\n• Sinergici: deltoide anteriore, tricipite brachiale, gran dentato\n\nPosizione di partenza:\n1. Siediti alla macchina pettorali.\n2. Impugna le maniglie all’altezza del petto.\n3. Spalle abbassate, core contratto.\n\nEsecuzione:\n• Spinta: espira e spingi le maniglie in avanti.\n• Ritorno: inspira e lascia ritornare le maniglie in modo controllato.\n\nConsigli pratici:\n• Mantieni il petto in fuori.\n• Evita gomiti troppo stretti.\n\nErrori comuni:\n• Sollevare le spalle.\n• Inarcare la schiena.\n\nVarianti:\n• Impugnatura stretta.\n• Impugnatura larga.\n\nBenefici:\n• Sviluppo mirato del pettorale.\n• Miglioramento stabilità scapolare.\n• Complemento alle spinte con bilanciere."
+  },
+  {
+    "name": "Panca Inclinata",
+    "imageUri": "assets/images/workout/panca_inclinata.png",
+    "gifUri": "assets/gifs/panca_inclinata.gif",
+    "muscleGroup": "Petto",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare la parte superiore dei pettorali, migliorando forza, definizione e simmetria del torace.\n\nMuscoli coinvolti:\n• Primari: grande pettorale (fibre clavicolari)\n• Sinergici: deltoide anteriore, tricipite brachiale, gran dentato\n\nPosizione di partenza:\n1. Regola la panca a 30–45°.\n2. Afferra il bilanciere o i manubri con presa prona, mani poco più larghe delle spalle.\n3. Piedi stabili a terra, core contratto, petto aperto.\n\nEsecuzione:\n• Spinta: espira e spingi il carico in alto fino a quasi estendere i gomiti.\n• Discesa: inspira e abbassa lentamente verso la parte alta del petto.\n\nConsigli pratici:\n• Scapole retratte e depresse.\n• Non sollevare il bacino.\n\nErrori comuni:\n• Panca troppo inclinata (>45°).\n• Scaricare il peso sulle mani.\n• Oscillare il busto.\n\nVarianti:\n• Con manubri.\n• Con presa stretta.\n\nBenefici:\n• Upper chest completo e definito.\n• Migliore equilibrio tra parte alta e bassa.\n• Trasferibile a sport e movimenti funzionali."
+  },
+  {
+    "name": "Panca Piana",
+    "imageUri": "assets/images/workout/panca_piana.png",
+    "gifUri": "assets/gifs/panca_piana.gif",
+    "muscleGroup": "Petto",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare forza e massa del grande pettorale, migliorando stabilità e potenza.\n\nMuscoli coinvolti:\n• Primari: grande pettorale (fibre sternali)\n• Sinergici: deltoide anteriore, tricipite brachiale, gran dentato\n\nPosizione di partenza:\n1. Sdraiati sulla panca, piedi a terra.\n2. Afferra il bilanciere con presa prona poco più larga delle spalle.\n3. Spalle retratte, core e glutei contratti.\n\nEsecuzione:\n• Spinta: espira e porta il bilanciere in alto.\n• Discesa: inspira e abbassa lentamente fino al petto.\n\nConsigli pratici:\n• Mantieni una leggera lordosi.\n• Non bloccare i gomiti.\n\nErrori comuni:\n• Gomiti troppo larghi.\n• Sollevare i piedi.\n• Rimbalzare il bilanciere.\n\nVarianti:\n• Presa stretta.\n• Con manubri.\n\nBenefici:\n• Incrementa forza e massa pettorale.\n• Stabilità delle spalle.\n• Cardine per performance sportive."
+  },
+  {
+    "name": "Spinte con i manubri",
+    "imageUri": "assets/images/workout/spinte_con_i_manubri.png",
+    "gifUri": "assets/gifs/spinte_con_i_manubri.gif",
+    "muscleGroup": "Spalle",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare forza e massa del deltoide, migliorando stabilità e resistenza.\n\nMuscoli coinvolti:\n• Primari: deltoide (fibre anteriori e mediali)\n• Sinergici: trapezio superiore, tricipite brachiale, gran dentato\n\nPosizione di partenza:\n1. Seduto o in piedi con core stabile.\n2. Impugna i manubri all’altezza spalle con presa neutra.\n3. Gomiti leggermente in avanti, scapole retratte.\n\nEsecuzione:\n• Spinta: espira e solleva i manubri sopra la testa.\n• Discesa: inspira e riporta lentamente all’altezza delle spalle.\n\nConsigli pratici:\n• Non inarcare la schiena.\n• Non usare gambe o slancio.\n\nErrori comuni:\n• Gomiti troppo larghi.\n• Oscillazioni del busto.\n• Bloccare i gomiti.\n\nVarianti:\n• Unilaterale.\n• Arnold press.\n\nBenefici:\n• Definizione e forza deltoidea.\n• Stabilità scapolare.\n• Trasferibile ad altri sport."
+  },
+  {
+    "name": "Lower Back",
+    "imageUri": "assets/images/workout/lower_back.png",
+    "gifUri": "assets/gifs/lower_back.gif",
+    "muscleGroup": "Schiena",
+    "recovery": 90,
+    "description": "Obiettivo:\nRinforzare il muscolo erettore spinale lombare, migliorando stabilità e resistenza della parte bassa della schiena.\n\nMuscoli coinvolti:\n• Primari: erettori spinali (lombari)\n• Sinergici: gluteo maggiore, bicipiti femorali, gran dorsale\n\nPosizione di partenza:\n1. Piedi sotto i rulli della panca iperestensioni, bacino appoggiato al cuscino.\n2. Braccia incrociate sul petto o mani dietro la nuca.\n3. Tronco allineato, core contratto.\n\nEsecuzione:\n• Salita: espira e solleva il busto fino a linea diritta.\n• Discesa: inspira e abbassa lentamente fino a parallelo al pavimento.\n\nConsigli pratici:\n• Collo in linea col busto.\n• Non estendere oltre la posizione neutra.\n\nErrori comuni:\n• Ruotare o piegare lateralmente.\n• Lasciare che i fianchi scivolino.\n• Spingere con le gambe.\n\nVarianti:\n• Braccia incrociate sul petto.\n• Con palla medica o disco dietro la nuca.\n\nBenefici:\n• Maggior forza lombare.\n• Migliore postura.\n• Supporto a sollevamenti e sport di forza."
+  },
+  {
+    "name": "Bicipiti con manubri in piedi",
+    "imageUri": "assets/images/workout/bicipiti_con_manubri_in_piedi.png",
+    "gifUri": "assets/gifs/bicipiti_con_manubri_in_piedi.gif",
+    "muscleGroup": "Bicipiti",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare forza e massa del bicipite brachiale, migliorando definizione e stabilità del gomito.\n\nMuscoli coinvolti:\n• Primari: bicipite brachiale\n• Sinergici: brachiale, brachioradiale, deltoide anteriore\n\nPosizione di partenza:\n1. In piedi, piedi alla larghezza delle anche, core contratto.\n2. Manubrio in ogni mano con presa supina.\n3. Braccia distese lungo i fianchi.\n\nEsecuzione:\n• Sollevamento: espira e fletti i gomiti portando i manubri alle spalle.\n• Discesa: inspira e abbassa lentamente fino a quasi distendere il braccio.\n\nConsigli pratici:\n• Gomiti vicini al torso.\n• Evita oscillazioni del busto.\n\nErrori comuni:\n• Spostare i gomiti in avanti o all’esterno.\n• Inarcare la schiena.\n• Piegare i polsi.\n\nVarianti:\n• Alternato.\n• Curl a martello.\n\nBenefici:\n• Definizione e massa del bicipite.\n• Stabilità del gomito.\n• Adatto a tutti i livelli."
+  },
+  {
+    "name": "Vertical Traction",
+    "imageUri": "assets/images/workout/vertical_traction.png",
+    "gifUri": "assets/gifs/vertical_traction.gif",
+    "muscleGroup": "Schiena",
+    "recovery": 90,
+    "description": "Obiettivo:\nAllargare e rafforzare il gran dorsale, migliorando postura e forza di trazione.\n\nMuscoli coinvolti:\n• Primari: latissimus dorsi\n• Sinergici: bicipiti brachiali, romboidi, trapezio, deltoide posteriore\n\nPosizione di partenza:\n1. Siediti con ginocchia bloccate sotto il rullo.\n2. Presa prona alla larghezza spalle o più ampia.\n3. Tronco inclinato 10–15°, petto aperto.\n\nEsecuzione:\n• Trazione: espira e porta la sbarra al petto guidando coi gomiti.\n• Ritorno: inspira e lascia risalire la sbarra fino a braccia estese.\n\nConsigli pratici:\n• Petto in fuori, busto fermo.\n• Regola il carico per buona tecnica.\n\nErrori comuni:\n• Inarcare eccessivamente la schiena.\n• Sollevare le spalle.\n• Trazioni incomplete.\n\nVarianti:\n• Presa neutra.\n• Presa inversa.\n\nBenefici:\n• V-shape del dorso.\n• Rinforzo della catena posteriore.\n• Passaggio verso trazioni libere."
+  },
+  {
+    "name": "Leg Press",
+    "imageUri": "assets/images/workout/leg_press.png",
+    "gifUri": "assets/gifs/press_leg.gif",
+    "muscleGroup": "Gambe",
+    "recovery": 90,
+    "description": "Obiettivo:\nRinforzare e definire i muscoli della parte inferiore del corpo, migliorando forza e stabilità di ginocchia e anche.\n\nMuscoli coinvolti:\n• Primari: quadricipite femorale\n• Sinergici: gluteo maggiore, bicipiti femorali, polpacci\n\nPosizione di partenza:\n1. Siediti sulla pressa con schiena ben appoggiata.\n2. Piedi sulla pedana alla larghezza delle anche, punte leggermente fuori.\n3. Mani sui maniglioni laterali, core contratto.\n\nEsecuzione:\n• Spinta: espira e spingi la pedana lontano fino a quasi estendere le ginocchia.\n• Ritorno: inspira e lascia tornare la pedana sotto controllo a 90°.\n\nConsigli pratici:\n• Schiena salda allo schienale.\n• Non far avanzare troppo le ginocchia.\n\nErrori comuni:\n• Bloccare le ginocchia.\n• Sollevare il bacino.\n• Far rimbalzare la pedana.\n\nVarianti:\n• Piedi alti per più glutei/femorali.\n• Piedi stretti per più quadricipite.\n• Monolaterale.\n\nBenefici:\n• Forza e massa gambe.\n• Stabilità del ginocchio.\n• Utile in sport e vita quotidiana."
+  },
+  {
+    "name": "Leg Curl",
+    "imageUri": "assets/images/workout/leg_curl.png",
+    "gifUri": "assets/gifs/leg_curl.gif",
+    "muscleGroup": "Gambe",
+    "recovery": 90,
+    "description": "Obiettivo:\nIsolare e potenziare i muscoli posteriori della coscia, migliorando forza e stabilità del ginocchio.\n\nMuscoli coinvolti:\n• Primari: bicipiti femorali\n• Sinergici: semimembranoso, semitendinoso, polpacci\n\nPosizione di partenza:\n1. Sdraiati a pancia in giù sulla macchina.\n2. Rullo sopra i talloni, piedi flessi.\n3. Mani alle impugnature, bacino aderente al cuscino.\n\nEsecuzione:\n• Flessione: espira e porta i talloni ai glutei.\n• Estensione: inspira e abbassa lentamente.\n\nConsigli pratici:\n• Bacino fermo.\n• Core contratto.\n\nErrori comuni:\n• Usare slancio.\n• Lasciare scivolare i fianchi.\n• Flessione incompleta.\n\nVarianti:\n• Leg Curl seduto.\n• Unilaterale.\n\nBenefici:\n• Forza e definizione femorali.\n• Stabilità del ginocchio.\n• Complemento a squat e stacchi."
+  },
+  {
+    "name": "Tricipiti ai cavi",
+    "imageUri": "assets/images/workout/tricipiti_ai_cavi.png",
+    "gifUri": "assets/gifs/tricipiti_ai_cavi.gif",
+    "muscleGroup": "Tricipiti",
+    "restSeconds": 90,
+    "description": "Obiettivo:\nPotenziare il tricipite brachiale, migliorando definizione e stabilità del gomito.\n\nMuscoli coinvolti:\n• Primari: tricipite brachiale\n• Sinergici: anconeo, deltoide posteriore, gran dorsale\n\nPosizione di partenza:\n1. Monta la corda al cavo alto.\n2. In piedi, leggermente avanti, core contratto.\n3. Gomiti fermi vicini al busto.\n\nEsecuzione:\n• Spinta: espira ed estendi le braccia verso il basso separando la corda.\n• Ritorno: inspira e risali lentamente a 90°.\n\nConsigli pratici:\n• Gomiti fissi.\n• Busto fermo.\n\nErrori comuni:\n• Spostare i gomiti.\n• Usare slancio.\n• Bloccare gomiti in estensione.\n\nVarianti:\n• Presa inversa.\n• Maniglia singola o barra corta.\n\nBenefici:\n• Massa e definizione tricipite.\n• Stabilità gomito.\n• Adatto a tutte le fasi di allenamento."
+  },
+  {
+    "name": "Bicipiti al bilanciere",
+    "imageUri": "assets/images/workout/bicipiti_al_bilanciere_in_piedi.png",
+    "gifUri": "assets/gifs/bicipiti_al_bilanciere_in_piedi.gif",
+    "muscleGroup": "Bicipiti",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare forza e massa del bicipite brachiale, migliorando la stabilità del gomito.\n\nMuscoli coinvolti:\n• Primari: bicipite brachiale\n• Sinergici: brachiale, brachioradiale, deltoide anteriore\n\nPosizione di partenza:\n1. In piedi, piedi alla larghezza delle anche, core contratto.\n2. Bilanciere con presa supina, mani poco più larghe delle spalle.\n3. Braccia distese, gomiti fissi.\n\nEsecuzione:\n• Sollevamento: espira e fletti i gomiti portando il bilanciere alle spalle.\n• Abbassamento: inspira e ritorna lentamente alla posizione iniziale.\n\nConsigli pratici:\n• Gomiti fermi.\n• Evita oscillazioni del busto.\n\nErrori comuni:\n• Inarcare la schiena.\n• Gomiti troppo alti o larghi.\n• Piegare i polsi.\n\nVarianti:\n• Presa stretta (capo lungo).\n• Presa larga (capo breve).\n\nBenefici:\n• Massa e definizione del bicipite.\n• Maggior controllo articolare.\n• Base per tutti i livelli di allenamento."
+  },
+  {
+    "name": "Delts Machine",
+    "imageUri": "assets/images/workout/delts_machine.png",
+    "gifUri": "assets/gifs/delts_machine.gif",
+    "muscleGroup": "Spalle",
+    "recovery": 90,
+    "description": "Obiettivo:\nIsolare e rafforzare il deltoide mediale, aumentando ampiezza delle spalle e definizione.\n\nMuscoli coinvolti:\n• Primari: deltoide mediale\n• Sinergici: deltoide anteriore, trapezio superiore, tricipite brachiale\n\nPosizione di partenza:\n1. Seduto, petto appoggiato allo schienale.\n2. Impugna le leve laterali all’altezza spalle.\n3. Piedi stabili, core contratto.\n\nEsecuzione:\n• Sollevamento: espira e apri le braccia fino a parallele al pavimento.\n• Ritorno: inspira e scendi lentamente.\n\nConsigli pratici:\n• Gomiti leggermente flessi.\n• Scapole depresse.\n\nErrori comuni:\n• Slancio eccessivo.\n• Troppa flessione del gomito.\n• Oscillazioni del busto.\n\nVarianti:\n• Bracci indipendenti (unilaterale).\n• Elastici o cavi in piedi.\n\nBenefici:\n• Ampiezza e definizione spalle.\n• Stabilità scapolare.\n• Prevenzione squilibri/infortuni cuffia rotatori."
+  },
+  {
+    "name": "Preacher Curl con manubrio",
+    "imageUri": "assets/images/workout/preacher_curl_con_manubrio.png",
+    "gifUri": "assets/gifs/preacher_curl_con_manubrio.gif",
+    "muscleGroup": "Bicipiti",
+    "recovery": 90,
+    "description": "Obiettivo:\nIsolare e sviluppare il bicipite brachiale, riducendo l’uso di muscoli accessori.\n\nMuscoli coinvolti:\n• Primari: bicipite brachiale\n• Sinergici: brachiale, brachioradiale\n\nPosizione di partenza:\n1. Siediti alla panca Scott con petto appoggiato.\n2. Impugna un manubrio con presa supina, braccio fermo sul supporto.\n3. Piedi a terra, core contratto.\n\nEsecuzione:\n• Sollevamento: espira e fletti il gomito portando il manubrio alla spalla.\n• Discesa: inspira e abbassa lentamente fino a distendere quasi il braccio.\n\nConsigli pratici:\n• Gomito stabile e allineato.\n• Evita oscillazioni del busto.\n\nErrori comuni:\n• Gomito che si stacca dal supporto.\n• Usare slancio.\n• Bloccare il gomito in estensione.\n\nVarianti:\n• Alternato.\n• Con bilanciere EZ.\n\nBenefici:\n• Migliore definizione e forza del bicipite.\n• Maggior isolamento del muscolo.\n• Ottimo per simmetria e controllo."
+  },
+  {
+    "name": "Aperture Frontali",
+    "imageUri": "assets/images/workout/aperture_frontali.png",
+    "gifUri": "assets/gifs/aperture_frontali.gif",
+    "muscleGroup": "Spalle",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare e definire la parte anteriore del deltoide, migliorando stabilità e controllo della spalla.\n\nMuscoli coinvolti:\n• Primari: deltoide anteriore\n• Sinergici: deltoide mediale, trapezio superiore, gran dentato\n\nPosizione di partenza:\n1. In piedi, piedi alla larghezza delle anche, core contratto.\n2. Manubri in presa prona davanti al corpo, gomiti leggermente flessi.\n\nEsecuzione:\n• Sollevamento: espira e porta i manubri fino all’altezza delle spalle.\n• Discesa: inspira e riporta lentamente alla posizione iniziale.\n\nConsigli pratici:\n• Non inarcare la schiena.\n• Evita lo slancio.\n\nErrori comuni:\n• Sollevare troppo oltre le spalle.\n• Oscillare il corpo.\n• Ruotare gomiti o polsi.\n\nVarianti:\n• Su panca inclinata.\n• Con bilanciere a presa stretta.\n\nBenefici:\n• Definizione del deltoide anteriore.\n• Migliora postura e stabilità scapolare.\n• Funzionale ai movimenti in avanti del braccio."
+  },
+  {
+    "name": "Pec Deck Fly",
+    "imageUri": "assets/images/workout/pec_deck_fly.png",
+    "gifUri": "assets/gifs/pec_deck_fly.gif",
+    "muscleGroup": "Petto",
+    "recovery": 90,
+    "description": "Obiettivo:\nIsolare e potenziare il grande pettorale, migliorando apertura toracica e definizione interna.\n\nMuscoli coinvolti:\n• Primari: grande pettorale\n• Sinergici: deltoide anteriore, gran dentato, tricipite brachiale\n\nPosizione di partenza:\n1. Siediti sulla Pec Deck con schiena e spalle ben appoggiate.\n2. Regola i bracci all’altezza del petto.\n3. Impugna le maniglie con gomiti leggermente flessi.\n\nEsecuzione:\n• Chiusura: espira e porta le impugnature davanti al petto ad arco.\n• Ritorno: inspira e apri lentamente fino a completo allungamento.\n\nConsigli pratici:\n• Mantieni il petto in fuori.\n• Concentrati sull’adduzione orizzontale.\n\nErrori comuni:\n• Bloccare i gomiti in chiusura.\n• Perdere il contatto scapole-schienale.\n• Discesa veloce.\n\nVarianti:\n• Su panca inclinata.\n• Unilaterale.\n\nBenefici:\n• Sviluppo della parte interna del petto.\n• Migliora simmetria e separazione muscolare.\n• Ideale in fase di definizione."
+  },
+  {
+    "name": "Bicipiti ai cavi",
+    "imageUri": "assets/images/workout/bicipiti_ai_cavi.png",
+    "gifUri": "assets/gifs/bicipiti_ai_cavi.gif",
+    "muscleGroup": "Bicipiti",
+    "recovery": 90,
+    "description": "Obiettivo:\nIsolare e potenziare il bicipite brachiale, migliorando definizione e stabilità del gomito.\n\nMuscoli coinvolti:\n• Primari: bicipite brachiale\n• Sinergici: brachiale, brachioradiale\n\nPosizione di partenza:\n1. Barra o corda al cavo basso.\n2. In piedi, gambe leggermente flesse, core contratto.\n3. Presa supina (barra) o neutra (corda), gomiti vicini al busto.\n\nEsecuzione:\n• Curl: espira e porta il carico verso le spalle.\n• Ritorno: inspira e distendi quasi completamente le braccia.\n\nConsigli pratici:\n• Gomiti fermi.\n• Evita momentum del busto.\n\nErrori comuni:\n• Oscillazioni del busto.\n• Flettere i polsi.\n• Range incompleto.\n\nVarianti:\n• Monobraccio.\n• Con barra EZ.\n\nBenefici:\n• Massa e definizione bicipite.\n• Tensione costante grazie al cavo.\n• Versatile e modulabile."
+  },
+  {
+    "name": "Crunch Obliquo",
+    "imageUri": "assets/images/workout/crunch_obliquo.png",
+    "gifUri": "assets/gifs/crunch_obliquo.gif",
+    "muscleGroup": "Addome",
+    "recovery": 90,
+    "description": "Obiettivo:\nPotenziare gli obliqui e definire la vita.\n\nMuscoli coinvolti:\n• Primari: obliquo esterno e interno\n• Sinergici: retto addominale, trasverso\n\nPosizione di partenza:\n1. Sdraiato, ginocchia piegate, piedi a terra.\n2. Mani dietro la testa o incrociate.\n\nEsecuzione:\n• Sollevamento: espira e ruota un gomito verso il ginocchio opposto.\n• Ritorno: inspira e torna lentamente.\n\nConsigli pratici:\n• Non tirare il collo.\n• Core contratto.\n\nErrori comuni:\n• Usare slancio.\n• Sollevare troppo il bacino.\n• Piegare il collo.\n\nVarianti:\n• Alla macchina/cavo.\n• Rotazione da seduto.\n\nBenefici:\n• Definizione vita.\n• Migliora stabilità e coordinazione.\n• Completa le routine addominali."
+  },
+  {
+    "name": "Crunch Inverso",
+    "imageUri": "assets/images/workout/crunch_inverso.png",
+    "gifUri": "assets/gifs/reverse_crunch.gif",
+    "muscleGroup": "Addome",
+    "recovery": 90,
+    "description": "Obiettivo:\nRinforzare la parte bassa del retto addominale.\n\nMuscoli coinvolti:\n• Primari: retto addominale (parte inferiore)\n• Sinergici: trasverso, obliqui\n\nPosizione di partenza:\n1. Sdraiato, braccia lungo i fianchi.\n2. Gambe piegate a 90°, piedi sollevati.\n\nEsecuzione:\n• Sollevamento bacino: espira e porta le ginocchia al petto.\n• Discesa: inspira e abbassa lentamente.\n\nConsigli pratici:\n• Non inarcare la schiena.\n• Movimento dal bacino.\n\nErrori comuni:\n• Spingere con le gambe.\n• Lasciar cadere le gambe.\n• Sollevare troppo il busto.\n\nVarianti:\n• Alternato.\n• Su panca inclinata.\n\nBenefici:\n• Rafforza il basso addome.\n• Migliora il controllo pelvico.\n• Ottimo complemento per core stability."
+  },
+  {
+    "name": "AB Crunch Machine",
+    "imageUri": "assets/images/workout/ab_crunch_machine.png",
+    "gifUri": "assets/gifs/ab_crunch_machine.gif",
+    "muscleGroup": "Addome",
+    "recovery": 90,
+    "description": "Obiettivo:\nRinforzare il retto addominale e stabilizzare il core.\n\nMuscoli coinvolti:\n• Primari: retto addominale\n• Sinergici: trasverso, obliqui, ileopsoas\n\nPosizione di partenza:\n1. Seduto alla macchina, schiena appoggiata.\n2. Afferra le impugnature, gambe bloccate sotto i rulli.\n\nEsecuzione:\n• Flessione: espira e fletti il busto in avanti.\n• Ritorno: inspira e ritorna lentamente.\n\nConsigli pratici:\n• Menton leggermente sollevato.\n• Non tirare con le braccia.\n\nErrori comuni:\n• Inarcare la schiena.\n• Sollevare i glutei.\n• Movimento esplosivo.\n\nVarianti:\n• Con torsione.\n• Su panca inclinata.\n\nBenefici:\n• Migliora forza e stabilità del core.\n• Supporta la postura.\n• Utile per definizione addominale."
+  },
+  {
+    "name": "Crunch alto",
+    "imageUri": "assets/images/workout/crunch.png",
+    "gifUri": "assets/gifs/crunch.gif",
+    "muscleGroup": "Addome",
+    "recovery": 90,
+    "description": "Obiettivo:\nSviluppare e definire la parte alta del retto addominale, migliorando la stabilità del tronco e la postura.\n\nMuscoli coinvolti:\n• Primari: retto addominale (superiore)\n• Sinergici: trasverso, obliqui esterni\n\nPosizione di partenza:\n1. Sdraiati supino, ginocchia a 90°, piedi a terra.\n2. Mani dietro la nuca o incrociate sul petto.\n3. Collo in linea con la colonna.\n\nEsecuzione:\n• Sollevamento: espira e porta le scapole verso le ginocchia.\n• Ritorno: inspira e abbassa lentamente senza rilassare il core.\n\nConsigli pratici:\n• Non tirare il collo.\n• Mantieni bacino e zona lombare a terra.\n• Esegui 15–20 ripetizioni controllate.\n\nErrori comuni:\n• Sollevare troppo il bacino.\n• Appoggiare del tutto la testa.\n• Usare slancio.\n\nVarianti:\n• Con torsione.\n• Hands-off crunch.\n\nBenefici:\n• Definizione parte alta dell’addome.\n• Migliora postura.\n• Adatto a tutti i livelli."
+  },
+  {
+    "name": "Corsa leggera",
+    "imageUri": "assets/images/workout/run.png",
+    "gifUri":"assets/gifs/run.gif" ,
+    "muscleGroup":  "Extra",
+    "description": "Obiettivo:\nMigliorare resistenza cardiovascolare, favorire il recupero muscolare, stimolare la circolazione e aumentare la capacità aerobica in modo sicuro e controllatoLa corsa leggera è una variante a ritmo moderato della corsa tradizionale, ideale per migliorare la resistenza aerobica e favorire il recupero attivo. Coinvolge principalmente quadricipiti, glutei, bicipiti femorali e polpacci, con il supporto del core e dei muscoli stabilizzatori per mantenere equilibrio e postura. \n\nPosizione di partenza: postura eretta, sguardo in avanti, spalle rilassate, busto leggermente inclinato in avanti e core attivo. Le braccia oscillano naturalmente in opposizione alle gambe e l’appoggio del piede avviene in modo morbido su avampiede o mesopiede. \n\nFasi di esecuzione: (1) Spinta — la gamba posteriore estende anca e ginocchio; (2) Fase di volo — breve sospensione con piede anteriore pronto all’appoggio; (3) Appoggio — il piede tocca terra sotto il baricentro per ammortizzare; (4) Recupero — la gamba posteriore avanza mantenendo il busto stabile. \n\nErrori comuni: passo troppo ampio, appoggio di tallone pesante, spalle rigide, busto inclinato in modo eccessivo, respirazione irregolare. \n\nVarianti: corsa leggera su tapis roulant, all’aperto o su terreno morbido per ridurre l’impatto articolare."
+  },
+  {
+    "name": "Yoga",
+    "imageUri":"assets/images/workout/yoga.png",
+    "gifUri": "assets/gifs/yoga.gif",
+    "muscleGroup": "Extra",
+    "description": "Obiettivo: migliorare equilibrio, flessibilità, forza e controllo posturale; ridurre stress e tensioni muscolari; favorire concentrazione, respirazione e benessere psicofisicoLo yoga è una disciplina che combina esercizi fisici, respirazione e concentrazione mentale per migliorare forza, flessibilità e benessere generale. A livello muscolare, coinvolge principalmente il core, i glutei, i quadricipiti, i muscoli posteriori della coscia, le spalle e la schiena. \n\nPosizione di partenza: dipende dalla sequenza o posizione scelta (asana), ma in generale si parte da una posizione stabile, con respiro profondo e postura allineata. Il core rimane attivo e il corpo rilassato ma controllato. \n\nFasi di esecuzione: (1) Entra gradualmente nella posizione mantenendo fluidità e controllo; (2) Respira in modo costante, profondo e regolare; (3) Mantieni l’allineamento tra testa, schiena e bacino; (4) Esci lentamente dalla posizione evitando movimenti bruschi. \n\nErrori comuni: forzare la flessibilità, trattenere il respiro, incurvare la schiena, perdere allineamento e tensione del core, eseguire i movimenti in modo rigido o troppo rapido. \n\nVarianti: yoga dinamico (vinyasa flow), yoga statico (hatha yoga), yoga posturale, power yoga, yoga per la mobilità articolare."
+  }
+]

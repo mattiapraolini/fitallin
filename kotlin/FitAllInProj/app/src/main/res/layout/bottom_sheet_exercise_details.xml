@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="24dp"
+    android:fillViewport="true"
+    android:background="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorSurfaceVariant"
+            app:title="Nome Esercizio"
+            app:titleTextColor="?attr/colorOnSurface"
+            app:navigationIcon="@drawable/baseline_arrow_back_24"
+            app:navigationIconTint="?attr/colorOnSurface"
+            app:titleCentered="true" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?attr/colorOutline"/>
+
+        <FrameLayout
+            android:id="@+id/gifContainer"
+            android:background="@drawable/bg_media_card"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="18dp">
+
+            <ImageView
+                android:id="@+id/ivExerciseGif"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:scaleType="fitCenter"
+                android:contentDescription="Gif esercizio"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/textGifPlaceholder"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:padding="18dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Nessuna GIF inserita"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gruppo muscolare:"
+                android:layout_marginEnd="8dp"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnSurface"
+                android:layout_gravity="center_vertical"/>
+
+            <TextView
+                android:id="@+id/tvMuscleGroup"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Item1"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:gravity="center_vertical|center_horizontal"
+                android:minHeight="48dp"
+                android:padding="8dp"
+                android:background="@drawable/bg_chip_surface_variant"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvExerciseDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="?attr/colorOnSurface"
+            android:lineSpacingExtra="4dp"
+            android:gravity="top|start"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Riga recupero (collassa se non serve) -->
+        <LinearLayout
+            android:id="@+id/recoveryRow"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_recovery_pill"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/ivRecoveryIcon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/baseline_timer_24"
+                app:tint="?attr/colorPrimary" />
+
+            <TextView
+                android:id="@+id/tvRecovery"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recupero: 90 s"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:layout_marginStart="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/timerGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/timerSetLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Set 1/4"
+                android:textColor="?attr/colorOnSurface"
+                android:background="?attr/colorSurface"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <Chronometer
+                android:id="@+id/workChronometer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:textColor="?attr/colorOnSurface"
+                android:background="?attr/colorSurface"
+                android:paddingTop="6dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPauseResume"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Avvia serie"
+                    android:textColor="?attr/colorOnPrimary"
+                    android:layout_marginRight="5dp"
+                    app:backgroundTint="?attr/colorPrimary"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPrimaryTimer"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Pausa"
+                    android:layout_marginStart="6dp"
+                    style="?attr/materialButtonOutlinedStyle"
+                    app:strokeColor="?attr/colorPrimary"
+                    app:strokeWidth="1dp"
+                    android:textColor="?attr/colorOnSurface"/>
+
+            </LinearLayout>
+
+            <!-- Countdown recupero (lo useremo dopo) -->
+            <TextView
+                android:id="@+id/recoveryCountdown"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recupero: 01:30"
+                android:textColor="?attr/colorOnSurface"
+                android:background="?attr/colorSurface"
+                android:visibility="gone"
+                android:paddingTop="8dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSkipRecovery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Salta recupero"
+                android:textColor="?attr/colorOnSurface"
+                app:backgroundTint="?attr/colorSurfaceVariant"
+                android:visibility="gone"
+                android:layout_marginTop="8dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCompleted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Esercizio completato!"
+                android:textColor="?attr/colorOnPrimary"
+                app:backgroundTint="?attr/colorPrimary"
+                android:enabled="false"
+                android:alpha="0.45"
+                android:visibility="gone"
+                android:layout_marginTop="12dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+
+

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="24dp"
+    android:fillViewport="true"
+    android:background="?attr/colorSurface">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header con frecce giorno precedente/successivo -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="8dp">
+
+            <ImageView
+                android:id="@+id/btnPrevDay"
+                android:src="@drawable/baseline_arrow_left_24"
+                android:contentDescription="Giorno Precedente"
+                app:tint="?attr/colorOnSurface"
+                android:background="@drawable/bg_icon_chip"
+                android:padding="8dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp" />
+
+            <TextView
+                android:id="@+id/date"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:textColor="?attr/colorOnSurface"
+                android:background="?attr/colorSurface"
+                android:layout_marginHorizontal="8dp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:layout_height="wrap_content" />
+
+            <ImageView
+                android:id="@+id/btnNextDay"
+                android:src="@drawable/baseline_arrow_right_24"
+                android:contentDescription="Giorno Successivo"
+                app:tint="?attr/colorOnSurface"
+                android:background="@drawable/bg_icon_chip"
+                android:padding="8dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp" />
+        </LinearLayout>
+
+        <!-- Totali -->
+        <TextView
+            android:id="@+id/totals"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurface"
+            android:background="?attr/colorSurface"
+            android:layout_marginBottom="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <!-- Lista esercizi completati -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvCompleted"
+            android:layout_width="match_parent"
+            android:background="?attr/colorSurface"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:contentDescription="Esercizi completati"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

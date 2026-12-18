@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar in alto -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:title="Nuova Scheda"
+        app:navigationIcon="@drawable/baseline_arrow_back_24"
+        app:titleCentered="true"/>
+
+    <!-- Contenuto principale -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:gravity="center_horizontal">
+
+        <!-- Titolo con il giorno e nome scheda -->
+        <TextView
+            android:id="@+id/tvTitolo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Giorno 1: NomeScheda"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Messaggio di errore (inizialmente GONE) -->
+        <TextView
+            android:id="@+id/tvErrore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seleziona almeno un gruppo muscolare!"
+            android:textColor="@android:color/holo_red_dark"
+            android:visibility="gone"
+            android:layout_marginBottom="8dp" />
+
+        <!-- RecyclerView per mostrare i gruppi muscolari selezionati con i relativi esercizi -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvGruppiMuscolari"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="8dp"
+            android:overScrollMode="ifContentScrolls"/>
+
+        <!-- Bottone per aggiungere gruppo muscolare -->
+        <Button
+            android:id="@+id/buttonAggiungiGruppo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aggiungi gruppo muscolare"
+            android:textColor="@color/black"
+            android:backgroundTint="@color/icon_tint"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Pulsanti Avanti e Indietro -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/buttonIndietro"
+                android:layout_width="0dp"
+                android:textColor="@color/black"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="@color/icon_tint"
+                android:text="Indietro" />
+
+            <Space
+                android:layout_width="16dp"
+                android:layout_height="wrap_content" />
+
+            <Button
+                android:id="@+id/buttonAvanti"
+                android:layout_width="0dp"
+                android:textColor="@color/black"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/icon_tint"
+                android:layout_weight="1"
+                android:text="Avanti" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Biometriche -->
+
+        <LinearLayout
+            android:id="@+id/addBiometricLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/recordWeightLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Peso (kg)">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/recordWeight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/recordHeightLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Altezza (cm)">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/recordHeight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginVertical="4dp"
+                android:background="?attr/colorOutlineVariant" />
+
+            <!-- Avvertenza valori facoltativi -->
+            <TextView
+                android:id="@+id/optionalValuesDisclaimer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="12dp"
+                android:lineSpacingExtra="2dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:text="I campi sottostanti sono facoltativi e necessari solo per misurazioni più precise nella tua sezione statistiche."
+                android:textAlignment="center"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="10dp"
+                android:textStyle="italic" />
+
+            <!-- Circonferenze opzionali -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/recordWaistLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Circonferenza vita (cm)">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/recordWaist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/recordNeckLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Circonferenza collo (cm)">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/recordNeck"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/recordHipsLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Circonferenza fianchi (cm)">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/recordHips"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <!-- Prestazionali -->
+        <LinearLayout
+            android:id="@+id/addPerformanceLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/recordMaxLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Peso sollevato (kg) | 1-RM">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/recordMax"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Spinner
+                android:id="@+id/recordExercise"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:spinnerMode="dropdown" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/saveRecordButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Aggiungi" />
+
+    </LinearLayout>
+
+</ScrollView>

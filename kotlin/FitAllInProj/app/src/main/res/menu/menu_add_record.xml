@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Pulsante Salva nella Toolbar -->
+    <item
+        android:id="@+id/saveMenu"
+        android:title="Salva"
+        android:icon="@drawable/done_ico"
+    app:showAsAction="ifRoom|withText" />
+</menu>
