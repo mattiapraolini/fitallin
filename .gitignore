@@ -1,0 +1,46 @@
+# --- Sistema operativo e Editor/IDE ---
+.DS_Store
+Thumbs.db
+desktop.ini
+**/.idea/
+**/.vscode/
+**/*.iml
+**/*.ipr
+**/*.iws
+
+# --- Android / Kotlin / Gradle ---
+**/.gradle/
+**/.kotlin/
+**/build/
+**/captures/
+**/local.properties
+*.hprof
+
+# --- Flutter / Dart ---
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+**/ephemeral/
+
+# --- Artefatti binari (da caricare solo nelle Releases) ---
+*.apk
+*.aab
+*.ipa
+*.app
+
+# --- Log e file temporanei ---
+*.log
+*.tmp
+*.bak
+
+# --- Credenziali, chiavi e variabili d'ambiente ---
+*.keystore
+*.jks
+.env
+.env.*
+**/google-services.json

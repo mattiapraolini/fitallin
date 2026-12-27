@@ -1,0 +1,74 @@
+<resources>
+
+    <style name="Shape.Rounded.XL" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <!-- COMPONENTI -->
+    <!-- Toolbar -->
+    <style name="App.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/appbar_bg</item>
+        <item name="titleTextColor">@color/appbar_fg</item>
+        <item name="subtitleTextColor">@color/appbar_fg</item>
+        <item name="navigationIconTint">@color/appbar_fg</item>
+        <item name="titleTextAppearance">@style/App.Toolbar.Title</item>
+    </style>
+
+    <style name="App.Toolbar.Title" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <!-- Card -->
+    <style name="App.Card" parent="Widget.MaterialComponents.CardView">
+        <!-- Background card -->
+        <item name="cardBackgroundColor">@color/surface_cardSchede</item>
+
+        <!-- Bordo leggero -->
+        <item name="strokeColor">@color/divider_cardSchede</item>
+        <item name="strokeWidth">1dp</item>
+
+        <!-- Forma -->
+        <item name="cardCornerRadius">22dp</item>
+
+        <!-- Ombra -->
+        <item name="cardUseCompatPadding">true</item>
+        <item name="cardElevation">6dp</item>
+    </style>
+
+    <!-- TextInput -->
+    <style name="App.TextInputLayout" parent="Widget.Material3.TextInputLayout.FilledBox.Dense">
+        <item name="boxBackgroundColor">@color/input_fill</item>
+        <item name="boxStrokeColor">@color/input_border</item>
+        <item name="hintTextColor">@color/textSecondary</item>
+        <item name="android:textColor">@color/textPrimary</item>
+        <item name="android:padding">8dp</item>
+        <item name="shapeAppearance">@style/App.Shape</item>
+    </style>
+
+    <!-- Angoli arrotondati -->
+    <style name="App.Shape" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="Widget.FitAllIn.DayCard" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">70dp</item>
+        <item name="android:layout_margin">8dp</item>
+
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="android:checkable">true</item>
+
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardUseCompatPadding">false</item>
+        <item name="cardBackgroundColor">@color/day_bg_selector</item>
+        <item name="strokeColor">@color/day_stroke_selector</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="checkedIcon">@null</item>
+    </style>
+
+</resources>

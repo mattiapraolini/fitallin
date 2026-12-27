@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+<com.google.android.material.appbar.MaterialToolbar
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:title="Seleziona Esercizi"
+    app:navigationIcon="@drawable/baseline_arrow_back_24"
+    app:titleTextColor="@color/black"
+    app:titleCentered="true"/>
+
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/rvEsercizi"
+    android:layout_marginTop="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1"
+    android:overScrollMode="ifContentScrolls"/>
+
+<Button
+    android:id="@+id/buttonConferma"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Conferma selezione"
+    android:textColor="@color/black"
+    android:layout_marginTop="500dp"/>
+
+</LinearLayout>

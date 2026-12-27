@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:background="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- RIGA Immagine + Nome -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="18dp">
+
+            <!-- FrameLayout per immagine e placeholder -->
+            <FrameLayout
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_marginEnd="18dp">
+
+                <!-- Immagine esercizio -->
+                <ImageView
+                    android:id="@+id/imagePreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/background"
+                    android:src="@drawable/ic_add_photo"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Scegli immagine"
+                    android:clickable="true"
+                    android:focusable="true" />
+
+
+                <TextView
+                    android:id="@+id/textImagePlaceholder"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:hint="Inserisci immagine"
+                    android:textColor="?attr/colorOnSurface"
+                    android:gravity="center"
+                    android:textSize="14sp"
+                    android:background="@android:color/transparent"/>
+
+                <ImageButton
+                    android:id="@+id/buttonDeleteImage"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="top|end"
+                    android:src="@drawable/baseline_close_24"
+                    android:background="?selectableItemBackgroundBorderless"
+                    android:contentDescription="Elimina immagine"
+                    android:visibility="gone"/>
+            </FrameLayout>
+
+            <!-- Nome esercizio -->
+            <EditText
+                android:id="@+id/editTextNomeEsercizio"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="?attr/colorSurface"
+                android:hint="Nome esercizio"
+                android:inputType="textCapSentences"
+                android:textColor="?attr/colorOnSurface"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:paddingBottom="4dp"
+                android:singleLine="true"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+
+        <!-- GIF (FrameLayout per placeholder) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginBottom="18dp">
+
+            <ImageView
+                android:id="@+id/gifPreview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/background"
+                android:scaleType="fitCenter"
+                android:contentDescription="Aggiungi GIF"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <TextView
+                android:id="@+id/textGifPlaceholder"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:hint="Inserisci qui la GIF"
+                android:textColor="?attr/colorOnSurface"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:background="@android:color/transparent"/>
+
+            <ImageButton
+                android:id="@+id/buttonDeleteGIF"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="top|end"
+                android:src="@drawable/baseline_close_24"
+                android:background="?selectableItemBackgroundBorderless"
+                android:contentDescription="Elimina GIF"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gruppo muscolare:"
+                android:textColor="?attr/colorOnSurface"
+                android:background="?attr/colorSurface"
+                android:textSize="15sp"
+                android:layout_marginEnd="8dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerGruppoMuscolare"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/colorOnSurface"
+                android:minHeight="48dp"
+                android:background="@color/background"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textErrorGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seleziona un gruppo muscolare"
+            android:textColor="@android:color/holo_red_dark"
+            android:textSize="13sp"
+            android:visibility="gone"
+            android:paddingTop="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tempo di riposo:"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="15sp"
+                android:layout_marginEnd="8dp"/>
+
+            <EditText
+                android:id="@+id/editTextTempoRiposo"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:layout_marginTop="10dp"
+                android:background="?attr/colorSurface"
+                android:textColor="?attr/colorOnSurface"
+                android:gravity="top|start"
+                android:hint="Scrivi tempo di riposo in secondi.."
+                android:imeOptions="actionDone"
+                android:overScrollMode="always"
+                android:scrollbars="vertical"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textErrorRiposo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inserire tempo di riposo"
+            android:textColor="@android:color/holo_red_dark"
+            android:textSize="13sp"
+            android:visibility="gone"
+            android:paddingTop="4dp"/>
+
+        <!-- Descrizione -->
+        <EditText
+            android:id="@+id/editTextDescrizione"
+            android:layout_width="match_parent"
+            android:layout_height="171dp"
+            android:layout_marginBottom="32dp"
+            android:background="@color/background"
+            android:textColor="?attr/colorOnSurface"
+            android:gravity="top|start"
+            android:scrollbars="vertical"
+            android:overScrollMode="always"
+            android:hint="Scrivi una descrizione.."
+            android:inputType="textMultiLine"
+            android:textSize="16sp"
+            android:imeOptions="actionDone"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Bottoni in orizzontale -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="63dp"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/buttonAnnulla"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="10dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/background"
+                android:text="ANNULLA"
+                android:textAllCaps="true"
+                android:textColor="?attr/colorOnSurface" />
+
+            <Button
+                android:id="@+id/buttonSalva"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/background"
+                android:text="SALVA"
+                android:textAllCaps="true"
+                android:textColor="?attr/colorOnSurface"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+
+
+

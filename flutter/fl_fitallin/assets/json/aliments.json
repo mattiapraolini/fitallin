@@ -1,0 +1,70 @@
+[
+  {
+    "nomeSezione": "Alimenti per colazione e/o merenda",
+    "alimenti": [
+      {"nome": "Latte intero", "kcal": 64.0, "proteine": 3.3, "grassi": 3.6, "carboidrati": 4.9},
+      {"nome": "Latte parzialmente scremato", "kcal": 46.0, "proteine": 3.5, "grassi": 1.5, "carboidrati": 5.0},
+      {"nome": "Yogurt intero", "kcal": 66.0, "proteine": 3.8, "grassi": 3.9, "carboidrati": 4.3},
+      {"nome": "Yogurt magro", "kcal": 36.0, "proteine": 3.3, "grassi": 0.9, "carboidrati": 4.0},
+      {"nome": "Yogurt magro alla frutta", "kcal": 53.6, "proteine": 4.4, "grassi": 0.1, "carboidrati": 7.46},
+      {"nome": "Yogurt ai cereali", "kcal": 113.0, "proteine": 3.01, "grassi": 3.5, "carboidrati": 16.5},
+      {"nome": "Succo di frutta", "kcal": 56.0, "proteine": 0.3, "grassi": 0.1, "carboidrati": 14.5},
+      {"nome": "Spremuta di agrumi", "kcal": 33.0, "proteine": 0.5, "grassi": 0.0, "carboidrati": 8.2},
+      {"nome": "Marmellata", "kcal": 222.0, "proteine": 0.5, "grassi": 0.0, "carboidrati": 58.7},
+      {"nome": "Zucchero", "kcal": 392.0, "proteine": 0.0, "grassi": 0.0, "carboidrati": 104.5},
+      {"nome": "Miele", "kcal": 304.0, "proteine": 0.6, "grassi": 0.6, "carboidrati": 80.3},
+      {"nome": "Biscotto frollino", "kcal": 429.0, "proteine": 7.2, "grassi": 13.8, "carboidrati": 73.7},
+      {"nome": "Biscotto secco", "kcal": 416.0, "proteine": 6.6, "grassi": 7.9, "carboidrati": 84.8},
+      {"nome": "Brioche", "kcal": 358.0, "proteine": 8.3, "grassi": 20.0, "carboidrati": 38.0},
+      {"nome": "Fette biscottate integrali", "kcal": 379.0, "proteine": 14.2, "grassi": 10.0, "carboidrati": 62.0},
+      {"nome": "Muesli", "kcal": 364.0, "proteine": 9.7, "grassi": 6.0, "carboidrati": 72.2}
+    ]
+  },
+  {
+    "nomeSezione": "Alimenti per primi, pane e sostituti",
+    "alimenti": [
+      {"nome": "Pane integrale", "kcal": 224.0, "proteine": 7.5, "grassi": 1.3, "carboidrati": 48.5},
+      {"nome": "Pasta", "kcal": 353.0, "proteine": 10.9, "grassi": 1.4, "carboidrati": 79.1},
+      {"nome": "Riso", "kcal": 332.0, "proteine": 6.7, "grassi": 0.4, "carboidrati": 80.4},
+      {"nome": "Patate", "kcal": 85.0, "proteine": 2.1, "grassi": 1.0, "carboidrati": 17.9}
+    ]
+  },
+  {
+    "nomeSezione": "Alimenti per i secondi piatti",
+    "alimenti": [
+      {"nome": "Carne (valori medi)", "kcal": 127.7, "proteine": 20.63, "grassi": 5.02, "carboidrati": 0.06},
+      {"nome": "Pesce (valori medi)", "kcal": 97.1, "proteine": 16.67, "grassi": 2.89, "carboidrati": 1.17},
+      {"nome": "Uova gallina intero (60g)", "kcal": 128.0, "proteine": 12.4, "grassi": 8.7, "carboidrati": 0.0},
+      {"nome": "Salumi (valori medi)", "kcal": 144.6, "proteine": 27.56, "grassi": 3.74, "carboidrati": 0.2},
+      {"nome": "Prosciutto cotto sgrassato", "kcal": 132.0, "proteine": 22.2, "grassi": 4.4, "carboidrati": 1.0},
+      {"nome": "Pr.di Parma/S. Daniele sgrassato", "kcal": 147.5, "proteine": 28.05, "grassi": 3.9, "carboidrati": 0.0},
+      {"nome": "Formaggi freschi (valori medi)", "kcal": 271.33, "proteine": 18.78, "grassi": 21.35, "carboidrati": 1.05},
+      {"nome": "Grana Padano DOP", "kcal": 392.0, "proteine": 33.0, "grassi": 28.0, "carboidrati": 0.0},
+      {"nome": "Ricotta vaccina", "kcal": 146.0, "proteine": 8.8, "grassi": 10.9, "carboidrati": 3.5},
+      {"nome": "Mozzarella", "kcal": 253.0, "proteine": 18.7, "grassi": 19.5, "carboidrati": 0.7},
+      {"nome": "Scamorza", "kcal": 334.0, "proteine": 25.0, "grassi": 25.4, "carboidrati": 1.0}
+    ]
+  },
+  {
+    "nomeSezione": "Frutta e verdura",
+    "alimenti": [
+      {"nome": "Frutta (valori medi)", "kcal": 35.39, "proteine": 0.68, "grassi": 0.18, "carboidrati": 8.28},
+      {"nome": "Verdura (valori medi)", "kcal": 20.13, "proteine": 1.74, "grassi": 0.2, "carboidrati": 3.01}
+    ]
+  },
+  {
+    "nomeSezione": "Legumi",
+    "alimenti": [
+      {"nome": "Legumi secchi (valori medi)", "kcal": 295.7, "proteine": 22.09, "grassi": 2.0, "carboidrati": 49.39},
+      {"nome": "Piselli freschi", "kcal": 52.0, "proteine": 76.0, "grassi": 0.2, "carboidrati": 12.4}
+    ]
+  },
+  {
+    "nomeSezione": "Condimenti",
+    "alimenti": [
+      {"nome": "Olio Oliva extravergine", "kcal": 899.0, "proteine": 0.0, "grassi": 99.9, "carboidrati": 0.0},
+      {"nome": "Burro", "kcal": 758.0, "proteine": 0.8, "grassi": 83.4, "carboidrati": 1.1}
+    ]
+  }
+]
+

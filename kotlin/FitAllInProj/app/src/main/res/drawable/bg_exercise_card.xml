@@ -1,0 +1,13 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Colore di sfondo: nero scurissimo -->
+    <solid android:color="#1E1E1E" />
+
+    <!-- Angoli arrotondati -->
+    <corners android:radius="12dp" />
+
+    <!-- Ombra simulata con bordo -->
+    <stroke
+        android:width="1dp"
+        android:color="#FFD54F" /> <!-- Bordo giallo chiaro -->
+</shape>

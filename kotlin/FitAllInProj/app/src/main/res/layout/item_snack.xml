@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/snackItemLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/tvSnackFoodName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Nome alimento"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:layout_weight="1" />
+
+    <ImageButton
+        android:id="@+id/btnRemoveSnackFood"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/remove_meal_ico"
+        android:contentDescription="Rimuovi alimento" />
+
+</LinearLayout>

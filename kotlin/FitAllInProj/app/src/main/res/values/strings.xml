@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">FitAllIn</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="profile_name_placeholder">Nome Utente</string>
+    <string name="gender">Genere</string>
+    <string name="age">Età</string>
+    <string name="lifestyle">Stile di Vita</string>
+    <string name="language">Lingua</string>
+    <string name="not_specified">Non specificato</string>
+
+    <string name="next">Avanti</string>
+    <string name="confirm">Conferma</string>
+
+    <string name="gender_male">Maschio</string>
+    <string name="gender_female">Femmina</string>
+    <string name="profile_saved">Profilo salvato</string>
+    <string-array name="lifestyle_options">
+        <item>Sedentario</item>
+        <item>Leggermente attivo</item>
+        <item>Moderatamente attivo</item>
+        <item>Molto attivo</item>
+        <item>Estremamente attivo</item>
+    </string-array>
+
+    <string-array name="filters_array">
+        <item>Nome</item>
+        <item>Gruppo Muscolare</item>
+        <item>Esercizi aggiunti da te</item>
+    </string-array>
+
+    <string-array name="routines_filters_array">
+        <item>Nome</item>
+        <item>Create da te</item>
+    </string-array>
+
+</resources>

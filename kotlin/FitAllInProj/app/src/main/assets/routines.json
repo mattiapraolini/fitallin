@@ -1,0 +1,66 @@
+[
+  {
+    "name": "3-Day Split",
+    "description": "G1: Petto/Bicipiti/Addome • G2: Gambe/Spalle/Addome • G3: Schiena/Tricipiti/Addome",
+    "days": [
+      {
+        "dayIndex": 0,
+        "exercises": [
+          { "exerciseName": "Panca Inclinata", "sets": 4, "reps": 10 },
+          { "exerciseName": "Pec Deck Fly", "sets": 4, "reps": 10 },
+          { "exerciseName": "Pectoral Machine", "sets": 3, "reps": 8 },
+          { "exerciseName": "Preacher Curl con manubrio", "sets": 3, "reps": 8 }
+        ]
+      },
+      {
+        "dayIndex": 1,
+        "exercises": [
+          { "exerciseName": "Leg Curl", "sets": 3, "reps": 12 },
+          { "exerciseName": "Leg Extension", "sets": 4, "reps": 10 },
+          { "exerciseName": "Leg Press", "sets": 4, "reps": 10 }
+        ]
+      },
+      {
+        "dayIndex": 2,
+        "exercises": [
+          { "exerciseName": "Lat Machine", "sets": 4, "reps": 10 },
+          { "exerciseName": "Vertical Traction", "sets": 4, "reps": 10 },
+          { "exerciseName": "Lower Back", "sets": 3, "reps": 10 }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Full Body-Ricondizionamento(RIV)",
+    "description": "G1: Petto/Bicipiti/Addome • G2: Gambe/Spalle/Addome • G3: Schiena/Tricipiti/Addome",
+    "days": [
+      {
+        "dayIndex": 0,
+        "exercises": [
+          { "exerciseName": "Spinte con i manubri", "sets": 4, "reps": 12 },
+          { "exerciseName": "Lat Machine", "sets": 4, "reps": 12 },
+          { "exerciseName": "Leg curl da sdraiato", "sets": 3, "reps": 12 },
+          { "exerciseName": "Curl con manubri in piedi", "sets": 3, "reps": 10 },
+          { "exerciseName": "Tirate ai cavi in basso", "sets": 3, "reps": 12 }
+        ]
+      },
+      {
+        "dayIndex": 1,
+        "exercises": [
+          { "exerciseName": "Spinte con i manubri", "sets": 3, "reps": 10 }
+        ]
+      },
+      {
+        "dayIndex": 2,
+        "exercises": [
+          { "exerciseName": "Aperture Frontali", "sets": 3, "reps": 10 },
+          { "exerciseName": "Pectoral Machine", "sets": 3, "reps": 10 },
+          { "exerciseName": "AB Crunch Machine", "sets": 3, "reps": 20 }
+        ]
+      }
+    ]
+  }
+]
+
+
+

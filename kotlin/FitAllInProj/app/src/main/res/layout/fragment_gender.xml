@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    tools:context=".fragments.onboarding.GenderFragment">
+
+    <!-- Titolo -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/genderTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/gender"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginBottom="32dp"
+        android:fontFamily="@font/poppins"
+        tools:text="Seleziona il tuo genere" />
+
+    <!-- Bottone Maschio -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonMale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/gender_male"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginBottom="16dp"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorSurfaceVariant"
+        tools:text="Maschio" />
+
+    <!-- Bottone Femmina -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonFemale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/gender_female"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginBottom="32dp"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorSurfaceVariant"
+        tools:text="Femmina" />
+
+    <!-- Pulsante Avanti -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/next"
+        android:enabled="false"
+        app:cornerRadius="12dp"
+        app:backgroundTint="?attr/colorPrimary"
+        android:textColor="?attr/colorOnPrimary"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>

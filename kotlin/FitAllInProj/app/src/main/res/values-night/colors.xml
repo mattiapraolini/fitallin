@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- BRAND / BASE -->
+
+    <color name="primary_accent">#00CF03</color>     <!-- Verde neon -->
+    <color name="primary_accent_variant">#00A602</color> <!-- Per hover / pressed -->
+    <color name="background_dark">#1C0221</color>    <!-- Fondo principale -->
+    <color name="surface_dark">#2A1230</color>       <!-- Card, textfield, bottom sheet -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="green">#41FF4E</color>
+    <color name="black_10">#1A000000</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="grey_300">#E0E0E0</color>
+    <color name="grey_400">#BDBDBD</color>
+    <color name="black_87">#DE000000</color>
+    <color name="surface_cardSchede">@color/surface_dark</color>
+    <color name="divider_cardSchede">@color/primary_accent_variant</color>
+
+
+
+    <!-- NEUTRALI / SUPPORTI -->
+
+    <color name="textPrimary">#E1E2EF</color>        <!-- Testo principale -->
+    <color name="textSecondary">#B497D6</color>      <!-- Testo secondario o disabilitato -->
+    <color name="divider">#3A2341</color>            <!-- Linee sottili / bordi -->
+    <color name="muted_bg">#BFACAA</color> <!-- Accento neutro di contrasto -->
+
+
+    <!-- APP STRUCTURE -->
+
+    <color name="background">@color/background_dark</color>
+    <color name="surface">@color/surface_dark</color>
+
+    <!-- AppBar -->
+    <color name="appbar_bg">#1C0221</color>
+    <color name="appbar_fg">@color/primary_accent</color>
+    <color name="appbar_addSchede_bg">@color/background_dark</color>
+    <color name="appbar_addSchede_fg">@color/primary_accent</color>
+
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_bg">@color/background_dark</color>
+    <color name="bottom_nav_selected">@color/primary_accent</color>
+    <color name="bottom_nav_unselected">@color/textSecondary</color>
+
+    <!-- Icone / Input -->
+    <color name="icon_tint">@color/primary_accent</color>
+    <color name="input_fill">@color/surface_dark</color>
+    <color name="input_border">@color/primary_accent_variant</color>
+
+    <!-- Status / Nav bar -->
+    <color name="system_status_bar">@color/background_dark</color>
+    <color name="system_nav_bar">@color/background_dark</color>
+
+</resources>

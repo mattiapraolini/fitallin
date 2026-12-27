@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="30dp"
+        android:gravity="center_vertical">
+        <ImageView
+            android:id="@+id/previousMonth"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="8dp"
+            android:src="@drawable/baseline_arrow_left_24"
+            app:tint="?attr/colorOnSurface"
+            android:background="?attr/selectableItemBackgroundBorderless"/>
+
+        <TextView
+            android:id="@+id/Mese"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AGOSTO 2025"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold"/>
+        <ImageView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:padding="8dp"
+            android:src="@drawable/baseline_arrow_right_24"
+            app:tint="?attr/colorOnSurface"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:id="@+id/nextMonth"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            style="@style/CalendarDayOfWeek"
+            android:text="LUN"/>
+
+        <TextView
+            style="@style/CalendarDayOfWeek"
+            android:text="MAR"/>
+
+        <TextView
+            style="@style/CalendarDayOfWeek"
+            android:text="MER"/>
+
+        <TextView
+            style="@style/CalendarDayOfWeek"
+            android:text="GIO"/>
+
+        <TextView
+            style="@style/CalendarDayOfWeek"
+            android:text="VEN"/>
+
+        <TextView
+            style="@style/CalendarDayOfWeek"
+            android:text="SAB"/>
+
+        <TextView
+            style="@style/CalendarDayOfWeek"
+            android:text="DOM"/>
+
+    </LinearLayout>
+
+    <!--- CALENDARIO-->
+    <GridView
+        android:id="@+id/calendarGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:numColumns="7"
+        android:horizontalSpacing="6dp"
+        android:verticalSpacing="6dp"
+        android:stretchMode="columnWidth"
+        android:gravity="center"
+        android:clipToPadding="false"
+        android:padding="4dp"/>
+
+    <!--- RIEPILOGO GIORNO-->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardDailySummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        app:cardElevation="2dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground"
+        app:cardCornerRadius="14dp"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="?attr/colorOnSurface"
+            android:padding="12dp">
+
+            <TextView
+                android:id="@+id/summaryTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Riepilogo"
+                android:textSize="16sp"
+                android:textColor="?attr/colorSurface"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/summaryLine"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Esercizi: 0 • Tempo d'allenamento: 00:00:00 • Tempo d'esecuzione: 00:00:00 • Tempo di riposo: 00:00:00"
+                android:textSize="14sp"
+                android:textColor="?attr/colorSurface"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+</LinearLayout>

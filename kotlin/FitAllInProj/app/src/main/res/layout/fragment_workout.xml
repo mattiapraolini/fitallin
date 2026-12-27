@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:padding="16dp"
+    tools:context=".fragments.HomeFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="?android:attr/listDivider"
+        android:dividerPadding="50dp"
+        android:gravity="center_horizontal|center_vertical"
+        android:orientation="vertical"
+        android:showDividers="middle">
+
+        <include
+            android:id="@+id/cardCalendar"
+            layout="@layout/card_layout" />
+
+        <include
+            android:id="@+id/cardWorkout"
+            layout="@layout/card_layout" />
+
+        <include
+            android:id="@+id/cardManuale"
+            layout="@layout/card_layout" />
+
+    </LinearLayout>
+</FrameLayout>

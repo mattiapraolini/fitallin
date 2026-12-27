@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/homeFragment"
+        android:title="Personale"
+        android:icon="@drawable/home_testico"/>
+
+    <item android:id="@+id/workoutFragment"
+        android:title="Allenamento"
+        android:icon="@drawable/workout_testico"/>
+
+    <item android:id="@+id/nutritionFragment"
+        android:title="Nutrizione"
+        android:icon="@drawable/nutrition_testico"/>
+
+    <item android:id="@+id/statsFragment"
+        android:title="Statistiche"
+        android:icon="@drawable/stats_testico"/>
+
+</menu>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <!-- BRAND / BASE COLORS -->
+    <color name="primary_yellow">#FFF313</color> <!-- accento principale -->
+    <color name="secondary_yellow">#FFF980</color> <!-- tono chiaro per hover o sfondi -->
+    <color name="accent_dark">#D4CA00</color>
+
+    <color name="black">#1F1E1B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="green">#535247</color>
+    <color name="black_10">#1A000000</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="grey_300">#E0E0E0</color>
+    <color name="grey_400">#BDBDBD</color>
+    <color name="black_87">#DE000000</color>
+
+    <color name="primary_accent">#3E3D32</color>
+    <color name="primary_accent_variant">#1F1E18</color>
+
+    <color name="background_dark">#F4F4F4</color>
+    <color name="surface_dark">#FFFFFF</color>
+
+
+    <!-- PALETTE PRINCIPALE -->
+
+    <!-- Toni neutri chiari -->
+    <color name="neutral_50">#F5F1DD</color>
+    <color name="neutral_100">#E7E5CD</color>
+    <color name="neutral_200">#EAE9CD</color>
+    <color name="neutral_300">#D3CEB0</color>
+    <color name="muted_bg">#E8DFDD</color>
+
+    <!-- Toni medi -->
+    <color name="neutral_400">#ABA78F</color>
+    <color name="neutral_500">#989786</color>
+    <color name="neutral_600">#737265</color>
+
+    <!-- Toni scuri -->
+    <color name="neutral_700">#535247</color>
+    <color name="neutral_800">#3E3D32</color>
+    <color name="neutral_900">#1F1E18</color>
+
+    <color name="surface_cardSchede">@color/neutral_100</color>
+    <color name="divider_cardSchede">@color/secondary_yellow</color>
+
+
+    <!-- APP THEME COLORS -->
+
+    <color name="background">@color/neutral_50</color>
+    <color name="surface">@color/white</color>
+    <color name="textPrimary">@color/black</color>
+    <color name="textSecondary">@color/neutral_600</color>
+    <color name="divider">@color/neutral_300</color>
+
+    <!-- AppBar -->
+    <color name="appbar_bg">@color/primary_accent_variant</color>
+    <color name="appbar_fg">@color/primary_yellow</color>
+    <color name="appbar_addSchede_bg">@color/background</color>
+    <color name="appbar_addSchede_fg">@color/textPrimary</color>"
+
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_bg">@color/primary_yellow</color>
+    <color name="bottom_nav_selected">@color/textPrimary</color>
+    <color name="bottom_nav_unselected">@color/textSecondary</color>
+
+    <!-- Icone / Input -->
+    <color name="icon_tint">@color/primary_yellow</color>
+    <color name="input_fill">#FFF9F2</color>
+    <color name="input_border">@color/primary_yellow</color>
+
+    <!-- System bars -->
+    <color name="system_status_bar">@color/black</color>
+    <color name="system_nav_bar">@color/background</color>
+
+</resources>

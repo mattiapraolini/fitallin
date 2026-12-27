@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/App.Card"
+    android:layout_width="match_parent"
+    android:layout_height="150dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginBottom="10dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    app:cardPreventCornerOverlap="true"
+    app:rippleColor="?attr/colorPrimary">
+
+    <!-- Immagine di sfondo -->
+    <ImageView
+        android:id="@+id/cardBackgroundImageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.85"
+        android:contentDescription="card_background_image"
+        android:scaleType="centerCrop"
+        android:src="@drawable/app_icon" />
+
+    <!-- Titolo sopra immagine -->
+    <TextView
+        android:id="@+id/cardTitleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="@font/poppins"
+        android:gravity="center"
+        android:shadowColor="?attr/colorPrimary"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="2"
+        android:text="Titolo Scheda"
+        android:textColor="?attr/colorOnPrimary"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+</com.google.android.material.card.MaterialCardView>

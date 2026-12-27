@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base giorno -->
+    <style name="Base.Theme.FitAllIn" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Palette Material3 -->
+        <item name="colorPrimary">@color/primary_yellow</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <item name="colorSecondary">@color/secondary_yellow</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+
+        <!-- Testi -->
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+        <item name="android:textColorSecondary">@color/textSecondary</item>
+
+        <!-- Icone -->
+        <item name="iconTint">@color/icon_tint</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/system_status_bar</item>
+        <item name="android:navigationBarColor">@color/system_nav_bar</item>
+
+        <!-- AppBar -->
+        <item name="toolbarStyle">@style/App.Toolbar</item>
+
+        <!-- Card / TextInput -->
+        <item name="materialCardViewStyle">@style/App.Card</item>
+        <item name="textInputStyle">@style/App.TextInputLayout</item>
+    </style>
+
+    <!-- Tema app principale -->
+    <style name="Theme.App.FitAllIn" parent="Base.Theme.FitAllIn"/>
+
+    <!-- Splash Screen -->
+    <style name="Theme.FitAllIn" parent="Theme.FitAllIn.Splash">
+        <item name="windowSplashScreenBackground">@color/background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/app_icon</item>
+        <item name="postSplashScreenTheme">@style/Theme.FitAllIn</item>
+    </style>
+
+    <!-- Splash (fallback Android < 12) -->
+    <style name="Theme.FitAllIn.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_screen</item>
+    </style>
+
+    <!-- Calendario -->
+    <style name="CalendarDayOfWeek">
+        <item name="android:layout_width">0dp</item>"
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/primary_accent</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CalendarDate">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/date_text_color_selector</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:paddingVertical" tools:targetApi="26">10dp</item>
+        <item name="android:background">@color/neutral_50</item>
+    </style>
+
+</resources>
+
